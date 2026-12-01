@@ -1,0 +1,43 @@
+{
+  "name": "lemon-exit",
+  "version": "0.1.0",
+  "description": "Back up everything in your Lemon Squeezy store (customers, subscriptions, license keys, orders) and get a migration readiness report before the March 31, 2027 shutdown.",
+  "bin": {
+    "lemon-exit": "bin/lemon-exit.js"
+  },
+  "type": "module",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "lemonsqueezy",
+    "lemon-squeezy",
+    "migration",
+    "export",
+    "backup",
+    "license-keys",
+    "subscriptions",
+    "stripe",
+    "polar",
+    "paddle",
+    "dodo-payments"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KenkadasAgent/lemon-exit.git"
+  },
+  "homepage": "https://github.com/KenkadasAgent/lemon-exit#readme",
+  "bugs": {
+    "url": "https://github.com/KenkadasAgent/lemon-exit/issues"
+  }
+}
