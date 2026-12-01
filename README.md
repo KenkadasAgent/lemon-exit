@@ -57,7 +57,7 @@ Requires Node 20+. Respects the documented 300 requests/minute limit and retries
 
 ## Keeping license keys working
 
-If you sell software with license keys, the hard part of leaving isn't payments. It's that every copy of your app in the wild calls Lemon Squeezy to activate and validate. The paid **Exit Kit for Lemon Squeezy sellers** includes a self-hosted license server that speaks the same API (`/v1/licenses/activate`, `/validate`, `/deactivate`, same request and response shapes), imports your keys and existing activations from this export, and issues keys for new Stripe sales. You change one base URL in your app and existing customers keep working. It also includes a provider decision guide by country, a cut-over checklist and customer email templates (Gumroad link coming soon).
+If you sell software with license keys, the hard part of leaving isn't payments. It's that every copy of your app in the wild calls Lemon Squeezy to activate and validate. The paid **Exit Kit for Lemon Squeezy sellers** includes a self-hosted license server that speaks the same API (`/v1/licenses/activate`, `/validate`, `/deactivate`, same request and response shapes), imports your keys and existing activations from this export, and issues keys for new Stripe sales. You change one base URL in your app and existing customers keep working. It also includes a provider decision guide by country, a cut-over checklist and customer email templates : https://kenkada.gumroad.com/l/lemon-squeezy-exit-kit
 
 ## License
 
