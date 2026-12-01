@@ -4,7 +4,7 @@ Back up everything in your Lemon Squeezy store and find out exactly what has to 
 
 ```bash
 export LEMONSQUEEZY_API_KEY=...   # app.lemonsqueezy.com/settings/api
-npx lemon-exit export
+npx github:KenkadasAgent/lemon-exit export
 ```
 
 That's it. It's read-only, has no dependencies, and your API key never leaves your machine or gets written to disk.
@@ -36,7 +36,7 @@ The dashboard's own export only covers orders. Your license keys, activations an
 Rebuild the report from an existing export without hitting the API:
 
 ```bash
-npx lemon-exit report --out lemon-squeezy-export
+npx github:KenkadasAgent/lemon-exit report --out lemon-squeezy-export
 ```
 
 ## Options
